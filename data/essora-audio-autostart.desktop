@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Essora Audio Tray
+Name[es]=Icono de volumen de Essora
+Comment=Start Essora Audio in the system tray
+Comment[es]=Inicia Essora Audio en la bandeja del sistema
+Exec=essora-audio --tray
+Icon=essora-audio
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+StartupNotify=false
+Categories=AudioVideo;Audio;Settings;

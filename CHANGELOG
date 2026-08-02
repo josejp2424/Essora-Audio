@@ -1,0 +1,54 @@
+essora-audio (0.3.2) stable; urgency=medium
+
+  * Remove the application-specific green, white and dark colour stylesheet.
+  * Use the active GTK3 system theme for the complete GUI and tray popup.
+  * Read the user theme from XDG_CONFIG_HOME/gtk-3.0/settings.ini or ~/.config/gtk-3.0/settings.ini.
+  * Fall back to /etc/gtk-3.0/settings.ini or the GTK/XSettings defaults.
+  * Watch the GTK3 settings directory and reload theme, icon theme and font changes while running.
+  * Replace custom coloured cards, badges and buttons with standard GTK3 widgets.
+  * Keep the tray popup opaque and framed with the current system theme.
+  * Show the active GTK theme, icon theme, font and settings path in Diagnostics.
+
+ -- josejp2424 <puppylinuxjosejp2424@gmail.com>  Sat, 01 Aug 2026 18:35:00 -0300
+
+essora-audio (0.3.1) stable; urgency=medium
+
+  * Make all Essora Audio top-level surfaces fully opaque and square.
+  * Remove rounded transparent corners from the tray volume popup.
+  * Remove popup shadows that could appear as black corner blocks under XLibre/JWM.
+  * Use square cards, buttons, badges and volume controls for consistent Essora styling.
+  * Apply the same compatibility rules to dialogs, message dialogs, popovers, menus and tooltips.
+
+ -- josejp2424 <puppylinuxjosejp2424@gmail.com>  Sat, 01 Aug 2026 18:10:00 -0300
+
+essora-audio (0.3.0) stable; urgency=medium
+
+  * Replace the tray left-click action with a compact volume popup.
+  * Add a clearly visible green-and-gray volume line beside the tray icon.
+  * Show the popup briefly when the mouse wheel changes the volume.
+  * Add percentage, mute and full-control buttons to the popup.
+  * Position the popup automatically above, below or beside the JWM tray.
+  * Keep the full Essora Audio window available from the popup and right-click menu.
+  * Avoid stealing keyboard focus when the popup is shown only as a wheel-volume indicator.
+  * Keep one C/GTK3 process for the tray, popup and full PipeWire controls.
+
+ -- josejp2424 <puppylinuxjosejp2424@gmail.com>  Sun, 26 Jul 2026 19:15:00 -0300
+
+essora-audio (0.1.1) stable; urgency=medium
+
+  * Make the unused portion of volume sliders visibly gray.
+  * Keep the active portion in Essora green.
+  * Add a dedicated GTK3 CSS class for consistent slider rendering.
+
+ -- josejp2424 <puppylinuxjosejp2424@gmail.com>  Wed, 22 Jul 2026 17:35:00 -0300
+
+essora-audio (0.1.0) stable; urgency=medium
+
+  * First native C/GTK3 release.
+  * PipeWire output and input detection through wpctl.
+  * Volume, mute and default-device controls.
+  * Puppy root runtime directory detection.
+  * Automatic refresh and integrated diagnostic report.
+  * Essora interface, SVG icon and twelve languages.
+
+ -- josejp2424 <puppylinuxjosejp2424@gmail.com>  Wed, 22 Jul 2026 00:00:00 -0300

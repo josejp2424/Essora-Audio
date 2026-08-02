@@ -1,0 +1,16 @@
+Package: essora-audio
+Version: @VERSION@
+Section: sound
+Priority: optional
+Architecture: @ARCH@
+Installed-Size: @INSTALLED_SIZE@
+Maintainer: josejp2424 <puppylinuxjosejp2424@gmail.com>
+Depends: libgtk-3-0, pipewire, wireplumber
+Suggests: pipewire-alsa
+Homepage: https://www.essora.org
+Description: PipeWire volume tray and control panel for Essora
+ Essora Audio is a lightweight GTK3 interface and system-tray applet for
+ controlling PipeWire through WirePlumber's wpctl utility. One process provides
+ output and input controls, dynamic Essora tray icons, wheel volume adjustment,
+ mute, default-device selection, GTK3 system-theme integration and diagnostics
+ without PulseAudio or systemd.
